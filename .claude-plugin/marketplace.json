@@ -1,0 +1,17 @@
+{
+  "name": "sks-fieldapps",
+  "owner": {
+    "name": "SKS",
+    "email": "mark.stow@sks.com.au"
+  },
+  "metadata": {
+    "description": "SKS Field Apps plugins for Claude"
+  },
+  "plugins": [
+    {
+      "name": "fieldapps",
+      "source": "./plugins/fieldapps",
+      "description": "SKS Field Apps — Dashboard, Quotes, Commissioning and Ideas Board, connected as you with your own permissions."
+    }
+  ]
+}

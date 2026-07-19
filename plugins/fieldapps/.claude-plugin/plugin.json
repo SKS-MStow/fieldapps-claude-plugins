@@ -1,0 +1,9 @@
+{
+  "name": "fieldapps",
+  "version": "1.0.0",
+  "description": "SKS Field Apps for Claude: Dashboard projects/tasks/shifts, Quotes, Commissioning and the Ideas Board. Connects as YOU — sign in with your Field Apps account; everything is scoped to your existing permissions.",
+  "author": {
+    "name": "SKS",
+    "email": "mark.stow@sks.com.au"
+  }
+}

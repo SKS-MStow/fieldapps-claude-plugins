@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "fieldapps-dashboard": {
+      "type": "http",
+      "url": "https://fieldapps.verdalecres.xyz/mcp/dashboard"
+    },
+    "fieldapps-quotes": {
+      "type": "http",
+      "url": "https://fieldapps.verdalecres.xyz/mcp/quotes"
+    },
+    "fieldapps-commissioning": {
+      "type": "http",
+      "url": "https://fieldapps.verdalecres.xyz/mcp/commissioning"
+    },
+    "fieldapps-ideas": {
+      "type": "http",
+      "url": "https://fieldapps.verdalecres.xyz/mcp/ideas"
+    }
+  }
+}
