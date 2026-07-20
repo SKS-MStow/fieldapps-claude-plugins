@@ -9,18 +9,30 @@ requires signing in with your own Field Apps account; every request runs with
 your normal app permissions, and MCP access can be revoked per user by an
 administrator at any time.
 
-## Install (everyone)
+## Install — Claude Cowork / Claude Code
 
-1. In Claude (web, desktop or Cowork), open **Customize** in the left sidebar.
+Plugin connectors load in **Cowork and Claude Code** (they are not used by the
+regular Chat surface):
+
+1. In Cowork, open **Customize** in the left sidebar.
 2. Go to the **Plugins** tab → **+** → **Add marketplace**.
 3. Enter `SKS-MStow/fieldapps-claude-plugins` and confirm.
 4. Click **Install** on **fieldapps**.
-5. The first time Claude uses a Field Apps tool you'll be asked to
-   **Connect** — sign in with your Field Apps username and password, then
+5. Sign in with your Field Apps username and password when prompted, then
    click **Allow access** on the consent screen.
 
-That's it. If sign-in works but you get *"MCP access is not enabled for this
-account"*, ask your Field Apps administrator to tick **MCP** on your user.
+In Claude Code: `claude plugin marketplace add SKS-MStow/fieldapps-claude-plugins`.
+
+## Install — regular Claude chat (claude.ai / Desktop)
+
+Chat uses custom connectors instead: **Settings → Connectors → Add custom
+connector** → paste one suite URL (e.g.
+`https://fieldapps.verdalecres.xyz/mcp/dashboard`) → leave Advanced settings
+blank → **Connect** → sign in → **Allow access**. Ask your administrator for
+your personal install link (`/connect/…`) for the full per-suite walkthrough.
+
+If sign-in works but you get *"MCP access is not enabled for this account"*,
+ask your Field Apps administrator to tick **MCP** on your user.
 
 ## Install (Team/Enterprise owners)
 
